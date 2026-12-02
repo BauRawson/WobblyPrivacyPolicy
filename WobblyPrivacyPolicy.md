@@ -2,7 +2,7 @@
 
 **Last updated: August 17, 2026**
 
-POP POP! is a game developed and published by **Wobbly**.
+POP POP! is a game developed and published by **michicho**.
 
 This Privacy Policy explains what information may be collected when you play POP POP! and how that information is used.
 
@@ -45,7 +45,7 @@ We do not sell players' personal information.
 
 POP POP! may be distributed through third-party gaming platforms such as Poki.
 
-These platforms may collect or process information according to their own privacy policies. Their data practices are separate from those of POP POP! and Wobbly.
+These platforms may collect or process information according to their own privacy policies. Their data practices are separate from those of POP POP! and michicho.
 
 ## Children's Privacy
 
@@ -71,5 +71,5 @@ Any changes will be published on this page with an updated "Last updated" date.
 
 If you have questions about this Privacy Policy, you can contact:
 
-**Wobbly**
+**michicho**
 **Email:** [playwobbly@gmail.com](mailto:playwobbly@gmail.com)

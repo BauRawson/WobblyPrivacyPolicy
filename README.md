@@ -1,4 +1,4 @@
-# Wobbly Games privacy policies
+# michicho Games privacy policies
 
 A tiny static site for hosting game privacy policies with GitHub Pages.
 
